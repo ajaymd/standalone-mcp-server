@@ -1,0 +1,9 @@
+server:
+  port: 8081
+mcp:
+  targetBaseUrl: http://localhost:8080/api/internal
+  apiKey: change-me-to-secure-key
+  allowedOrigins: "*"
+logging:
+  level:
+    root: INFO
